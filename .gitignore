@@ -1,0 +1,7 @@
+# local ignores - martinezmar8
+*.db
+*.sqlite
+*.swo
+*.log
+build/
+.env.local
